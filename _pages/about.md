@@ -40,27 +40,27 @@ My research focuses on natural language processing and machine learning.
 
 **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
 **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He  
-*arXiv, 2025*. First author. The paper has a GitHub code repository. [More details](/LJT-Homepage/publication/2025-synlogic)
+*arXiv, 2025*. First author. The paper has a GitHub code repository. [More details]({{ site.baseurl }}/publication/2025-synlogic)
 
 **On the Perception Bottleneck of VLMs for Chart Understanding**  
 **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He  
-*arXiv, 2025*. First author. Code repository: Vision4Chart. [More details](/LJT-Homepage/publication/2025-on-the-perception-bottleneck-of-vlms-for-chart-understanding)
+*arXiv, 2025*. First author. Code repository: Vision4Chart. [More details]({{ site.baseurl }}/publication/2025-on-the-perception-bottleneck-of-vlms-for-chart-understanding)
 
 **On the Universal Truthfulness Hyperplane Inside LLMs**  
 **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He  
-*EMNLP 2024*. First author. Code repository: Universal_Truthfulness_Hyperplane. [More details](/LJT-Homepage/publication/2024-on-the-universal-truthfulness-hyperplane-inside-llms)
+*EMNLP 2024*. First author. Code repository: Universal_Truthfulness_Hyperplane. [More details]({{ site.baseurl }}/publication/2024-on-the-universal-truthfulness-hyperplane-inside-llms)
 
 **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**  
 Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He  
-*ICML 2024*. Co-author. [More details](/LJT-Homepage/publication/2024-in-context-sharpness-as-alerts)
+*ICML 2024*. Co-author. [More details]({{ site.baseurl }}/publication/2024-in-context-sharpness-as-alerts)
 
 **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**  
 Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He  
-*NeurIPS 2023*. Co-author. [More details](/LJT-Homepage/publication/2023-c-eval)
+*NeurIPS 2023*. Co-author. [More details]({{ site.baseurl }}/publication/2023-c-eval)
 
 **Composing Parameter-Efficient Modules with Arithmetic Operations**  
 Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He  
-*NeurIPS 2023*. Co-author. [More details](/LJT-Homepage/publication/2023-composing-parameter-efficient-modules-with-arithmetic-operations)
+*NeurIPS 2023*. Co-author. [More details]({{ site.baseurl }}/publication/2023-composing-parameter-efficient-modules-with-arithmetic-operations)
 
 # Honors and Awards
 
